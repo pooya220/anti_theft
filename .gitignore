@@ -1,0 +1,9 @@
+/anti_theft_config.h
+**/build/
+**/.arduino-build*/
+**/.codex-build*/
+*.bin
+*.elf
+*.hex
+*.map
+*.d
